@@ -1,10 +1,10 @@
 @font-face {
   font-family: 'colormag-econs';
-  src:  url('/wp/wp-content/themes/colormag/inc/compatibility/elementor/assets/fonts/colormag-econs.eot?qrxuz2');
-  src:  url('/wp/wp-content/themes/colormag/inc/compatibility/elementor/assets/fonts/colormag-econs.eot?qrxuz2#iefix') format('embedded-opentype'),
-    url('/wp/wp-content/themes/colormag/inc/compatibility/elementor/assets/fonts/colormag-econs.ttf?qrxuz2') format('truetype'),
-    url('/wp/wp-content/themes/colormag/inc/compatibility/elementor/assets/fonts/colormag-econs.woff?qrxuz2') format('woff'),
-    url('/wp/wp-content/themes/colormag/inc/compatibility/elementor/assets/fonts/colormag-econs.svg?qrxuz2#colormag-econs') format('svg');
+  src:  url('https://127.0.0.1:5500/wp-content/themes/colormag/inc/compatibility/elementor/assets/fonts/colormag-econs.eot?qrxuz2');
+  src:  url('https://127.0.0.1:5500/wp-content/themes/colormag/inc/compatibility/elementor/assets/fonts/colormag-econs.eot?qrxuz2#iefix') format('embedded-opentype'),
+    url('https://127.0.0.1:5500/wp-content/themes/colormag/inc/compatibility/elementor/assets/fonts/colormag-econs.ttf?qrxuz2') format('truetype'),
+    url('https://127.0.0.1:5500/wp-content/themes/colormag/inc/compatibility/elementor/assets/fonts/colormag-econs.woff?qrxuz2') format('woff'),
+    url('https://127.0.0.1:5500/wp-content/themes/colormag/inc/compatibility/elementor/assets/fonts/colormag-econs.svg?qrxuz2#colormag-econs') format('svg');
   font-weight: normal;
   font-style: normal;
 }

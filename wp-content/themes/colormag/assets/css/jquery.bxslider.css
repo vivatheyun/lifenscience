@@ -43,7 +43,7 @@ ul.bxslider {
 /* LOADER */
 .cm-slider .bx-loading {
   min-height: 50px;
-  background: url('/wp/wp-content/themes/colormag/assets/css/images/bx_loader.gif') center center no-repeat #ffffff;
+  background: url('https://127.0.0.1:5500/wp-content/themes/colormag/assets/css/images/bx_loader.gif') center center no-repeat #ffffff;
   height: 100%;
   width: 100%;
   position: absolute;
@@ -91,7 +91,7 @@ ul.bxslider {
 /* DIRECTION CONTROLS (NEXT / PREV) */
 .cm-slider .bx-prev {
   left: 10px;
-  background: url('/wp/wp-content/themes/colormag/assets/css/images/controls.png') no-repeat 0 -32px;
+  background: url('https://127.0.0.1:5500/wp-content/themes/colormag/assets/css/images/controls.png') no-repeat 0 -32px;
 }
 .cm-slider .bx-prev:hover,
 .cm-slider .bx-prev:focus {
@@ -99,7 +99,7 @@ ul.bxslider {
 }
 .cm-slider .bx-next {
   right: 10px;
-  background: url('/wp/wp-content/themes/colormag/assets/css/images/controls.png') no-repeat -43px -32px;
+  background: url('https://127.0.0.1:5500/wp-content/themes/colormag/assets/css/images/controls.png') no-repeat -43px -32px;
 }
 .cm-slider .bx-next:hover,
 .cm-slider .bx-next:focus {
@@ -128,7 +128,7 @@ ul.bxslider {
   width: 10px;
   height: 11px;
   outline: 0;
-  background: url('/wp/wp-content/themes/colormag/assets/css/images/controls.png') -86px -11px no-repeat;
+  background: url('https://127.0.0.1:5500/wp-content/themes/colormag/assets/css/images/controls.png') -86px -11px no-repeat;
   margin: 0 3px;
 }
 .cm-slider .bx-controls-auto .bx-start:hover,
@@ -142,7 +142,7 @@ ul.bxslider {
   width: 9px;
   height: 11px;
   outline: 0;
-  background: url('/wp/wp-content/themes/colormag/assets/css/images/controls.png') -86px -44px no-repeat;
+  background: url('https://127.0.0.1:5500/wp-content/themes/colormag/assets/css/images/controls.png') -86px -44px no-repeat;
   margin: 0 3px;
 }
 .cm-slider .bx-controls-auto .bx-stop:hover,

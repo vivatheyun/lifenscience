@@ -1314,7 +1314,7 @@ body.demo-import-message-popup {
 	padding-top: 200px;
 	padding-bottom: 400px;
 	text-align: center;
-	background: url("/wp/wp-content/themes/colormag/inc/admin/images/starter-templates-background.jpg");
+	background: url("https://127.0.0.1:5500/wp-content/themes/colormag/inc/admin/images/starter-templates-background.jpg");
 	background-size: cover;
 	background-repeat: no-repeat;
 }
@@ -2959,7 +2959,7 @@ body.demo-import-message-popup {
 	padding-top: 200px;
 	padding-bottom: 400px;
 	text-align: center;
-	background: url("/wp/wp-content/themes/colormag/inc/admin/images/starter-templates-background.jpg");
+	background: url("https://127.0.0.1:5500/wp-content/themes/colormag/inc/admin/images/starter-templates-background.jpg");
 	background-size: cover;
 	background-repeat: no-repeat;
 }

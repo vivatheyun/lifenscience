@@ -6,11 +6,11 @@
  * -------------------------- */
 @font-face {
   font-family: 'owfont';
-  src: url('/wp/wp-content/themes/colormag/assets/fonts/owfont-regular.eot?v=1.0.0');
-  src: url('/wp/wp-content/themes/colormag/assets/fonts/owfont-regular.eot#iefix&v=1.0.0') format('embedded-opentype'),
-	   url('/wp/wp-content/themes/colormag/assets/fonts/owfont-regular.woff') format('woff'),
-	   url('/wp/wp-content/themes/colormag/assets/fonts/owfont-regular.ttf') format('truetype'),
-	   url('/wp/wp-content/themes/colormag/assets/fonts/owfont-regular.svg#owf-regular') format('svg');
+  src: url('https://127.0.0.1:5500/wp-content/themes/colormag/assets/fonts/owfont-regular.eot?v=1.0.0');
+  src: url('https://127.0.0.1:5500/wp-content/themes/colormag/assets/fonts/owfont-regular.eot#iefix&v=1.0.0') format('embedded-opentype'),
+	   url('https://127.0.0.1:5500/wp-content/themes/colormag/assets/fonts/owfont-regular.woff') format('woff'),
+	   url('https://127.0.0.1:5500/wp-content/themes/colormag/assets/fonts/owfont-regular.ttf') format('truetype'),
+	   url('https://127.0.0.1:5500/wp-content/themes/colormag/assets/fonts/owfont-regular.svg#owf-regular') format('svg');
   font-weight: normal;
   font-style: normal;
 }
